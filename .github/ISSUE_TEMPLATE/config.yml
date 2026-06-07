@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Tabminton website
+    url: https://tabminton.com
+    about: Learn more about Tabminton.
+  - name: Email support
+    url: mailto:support@tabminton.com
+    about: Get in touch with the team directly.

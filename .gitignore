@@ -1,0 +1,12 @@
+# Local planning / drafts — not for the public repo
+release-repo-plan.md
+repo-setup-checklist.md
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
